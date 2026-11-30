@@ -19,10 +19,10 @@ Certainly, Sir. Below is the complete Markdown file, with only one modification:
 | -- | ----------------------------------------------------------------- | -------- |
 | 7  | You Have 24 Hours. So Why Does It Feel Like You Have No Time?     | ☑     |
 | 8  | Watch This for 75 Seconds Before You Waste Another Day.           | ☑     |
-| 9  | The 2-Minute Decision That Can Save You Hours of Procrastination. | <br>     |
-| 10 | Your Calendar Reveals More About You Than Your Personality Test.  | <br>     |
-| 11 | Stop Managing Your Time. Start Managing Your Attention.           | <br>     |
-| 12 | One Year From Now, You'll Wish You Had Started Today.             | <br>     |
+| 9  | The 2-Minute Decision That Can Save You Hours of Procrastination. | ☑|
+| 10 | Your Calendar Reveals More About You Than Your Personality Test.  | ☑    |
+| 11 | Stop Managing Your Time. Start Managing Your Attention.           | ☑    |
+| 12 | One Year From Now, You'll Wish You Had Started Today.             | ☑    |
 
 ## **3. Responsibility, discipline & personal accountability**
 
