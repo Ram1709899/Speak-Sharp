@@ -6,19 +6,19 @@ Certainly, Sir. Below is the complete Markdown file, with only one modification:
 
 | # | Video title                                                   | Progress |
 | - | ------------------------------------------------------------- | -------- |
-| 1 | In 60 Seconds, Understand Why You Are Your Own Biggest Enemy. | ☑    |
-| 2 | The 5-Second Rule That Can Help You Stop Overthinking.        | <br>     |
-| 3 | Nobody Talks About the Psychological Power of Walking Away.   | <br>     |
-| 4 | What If Being Rejected Is Actually a Sign You're Growing?     | <br>     |
-| 5 | Stop Trying to Be Liked. Start Becoming Respected.            | <br>     |
-| 6 | The Uncomfortable Truth About Knowing Yourself.               | <br>     |
+| 1 | In 60 Seconds, Understand Why You Are Your Own Biggest Enemy. | ☑     |
+| 2 | The 5-Second Rule That Can Help You Stop Overthinking.        | ☑     |
+| 3 | Nobody Talks About the Psychological Power of Walking Away.   | ☑     |
+| 4 | What If Being Rejected Is Actually a Sign You're Growing?     | ☑     |
+| 5 | Stop Trying to Be Liked. Start Becoming Respected.            | ☑     |
+| 6 | The Uncomfortable Truth About Knowing Yourself.               | ☑     |
 
 ## **2. Time management, productivity & execution**
 
 | #  | Video title                                                       | Progress |
 | -- | ----------------------------------------------------------------- | -------- |
-| 7  | You Have 24 Hours. So Why Does It Feel Like You Have No Time?     | <br>     |
-| 8  | Watch This for 75 Seconds Before You Waste Another Day.           | <br>     |
+| 7  | You Have 24 Hours. So Why Does It Feel Like You Have No Time?     | ☑     |
+| 8  | Watch This for 75 Seconds Before You Waste Another Day.           | ☑     |
 | 9  | The 2-Minute Decision That Can Save You Hours of Procrastination. | <br>     |
 | 10 | Your Calendar Reveals More About You Than Your Personality Test.  | <br>     |
 | 11 | Stop Managing Your Time. Start Managing Your Attention.           | <br>     |
