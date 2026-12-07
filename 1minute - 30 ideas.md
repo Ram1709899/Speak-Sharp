@@ -22,40 +22,40 @@ Certainly, Sir. Below is the complete Markdown file, with only one modification:
 | 9  | The 2-Minute Decision That Can Save You Hours of Procrastination. | ☑|
 | 10 | Your Calendar Reveals More About You Than Your Personality Test.  | ☑    |
 | 11 | Stop Managing Your Time. Start Managing Your Attention.           | ☑    |
-| 12 | One Year From Now, You'll Wish You Had Started Today.             | ☑    |
+| 12 | One Year From Now, You'll Wish You Had Started Today.             | 8 dec   |
 
 ## **3. Responsibility, discipline & personal accountability**
 
 | #  | Video title                                                                           | Progress |
 | -- | ------------------------------------------------------------------------------------- | -------- |
-| 13 | Nobody Owes You an Explanation for Your Failed Expectations.                          | <br>     |
-| 14 | The Day You Stop Blaming Others, Your Life Changes.                                   | <br>     |
-| 15 | 55 Seconds to Understand the Difference Between Excuses and Reasons.                  | <br>     |
-| 16 | Your Life Is Your Responsibility. Even When It's Not Your Fault.                      | <br>     |
-| 17 | Can You Keep a Promise You Made Only to Yourself?                                     | <br>     |
-| 18 | The Most Dangerous Person Is Someone Who Takes Responsibility for Everything They Do. | <br>     |
+| 13 | Nobody Owes You an Explanation for Your Failed Expectations.                          | 9 dec     |
+| 14 | The Day You Stop Blaming Others, Your Life Changes.                                   | 12 dec    |
+| 15 | 55 Seconds to Understand the Difference Between Excuses and Reasons.                  | 15 dec     |
+| 16 | Your Life Is Your Responsibility. Even When It's Not Your Fault.                      | 18 dec     |
+| 17 | Can You Keep a Promise You Made Only to Yourself?                                     | 21 dec     |
+| 18 | The Most Dangerous Person Is Someone Who Takes Responsibility for Everything They Do. | 24 dec     |
 
 ## **4. Communication, relationships & social intelligence**
 
 | #  | Video title                                                                     | Progress |
 | -- | ------------------------------------------------------------------------------- | -------- |
-| 19 | Say Less. Observe More. Understand Everything.                                  | <br>     |
-| 20 | The Art of Making People Feel Important Without Saying Much.                    | <br>     |
-| 21 | Why You Should Never Win Every Argument.                                        | <br>     |
-| 22 | Master This One Skill and Become Impossible to Ignore: Listening.               | <br>     |
-| 23 | 60 Seconds to Understand Why Your Silence Can Be More Powerful Than Your Words. | <br>     |
-| 24 | Learn to Say NO Without Feeling Guilty.                                         | <br>     |
+| 19 | Say Less. Observe More. Understand Everything.                                  | 10 dec    |
+| 20 | The Art of Making People Feel Important Without Saying Much.                    | 13 dec     |
+| 21 | Why You Should Never Win Every Argument.                                        | 16 dec     |
+| 22 | Master This One Skill and Become Impossible to Ignore: Listening.               | 19 dec     |
+| 23 | 60 Seconds to Understand Why Your Silence Can Be More Powerful Than Your Words. | 22 dec     |
+| 24 | Learn to Say NO Without Feeling Guilty.                                         | 25 dec     |
 
 ## **5. Growth, ambition & life philosophy**
 
 | #  | Video title                                                            | Progress |
 | -- | ---------------------------------------------------------------------- | -------- |
-| 25 | The Beauty of Being Lost Is That You Get to Discover Yourself.         | <br>     |
-| 26 | What If Your Biggest Setback Is Preparing You for Something Bigger?    | <br>     |
-| 27 | You Don't Need a New Life. You Need a New Perspective.                 | <br>     |
-| 28 | 90 Seconds to Understand Why Comfort Is Expensive.                     | <br>     |
-| 29 | Stop Comparing Your Chapter 1 to Someone Else's Chapter 20.            | <br>     |
-| 30 | One Day, You'll Realise That Your Ordinary Days Were Your Entire Life. | <br>     |
+| 25 | The Beauty of Being Lost Is That You Get to Discover Yourself.         | 11 dec     |
+| 26 | What If Your Biggest Setback Is Preparing You for Something Bigger?    | 14 dec     |
+| 27 | You Don't Need a New Life. You Need a New Perspective.                 | 17 dec     |
+| 28 | 90 Seconds to Understand Why Comfort Is Expensive.                     | 20 dec     |
+| 29 | Stop Comparing Your Chapter 1 to Someone Else's Chapter 20.            | 23 dec     |
+| 30 | One Day, You'll Realise That Your Ordinary Days Were Your Entire Life. | 26 dec     |
 
 ---
 
